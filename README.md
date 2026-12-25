@@ -30,10 +30,10 @@ graph LR
 
 Yêu cầu: [Bun](https://bun.sh) (khuyên dùng) hoặc [Node.js](https://nodejs.org) 18 trở lên.
 
-Tải mã nguồn (thay `<repository-url>` bằng đường dẫn repo):
+Tải mã nguồn:
 
 ```bash
-git clone <repository-url> blockchain-elearning
+git clone https://github.com/Long-Phan-R1YSu/blockchain-elearning.git
 cd blockchain-elearning
 ```
 
